@@ -71,7 +71,7 @@ The evaluation fails if any metric is below its threshold or a single leak is fo
 | MRR | 1.00 | 0.80 |
 | Answer correctness | 1.00 | 0.85 |
 | Citation accuracy | 1.00 | 0.85 |
-| Faithfulness (model as judge) | 1.00 | 0.90 |
+| Faithfulness (model as judge) | 0.95 to 1.00 | 0.90 |
 | Refusal accuracy | 1.00 | 1.00 |
 | Permission leak rate | 0.00 | 0.00 |
 
@@ -88,5 +88,6 @@ Experiments (chunking, search modes, one failure and its fix) are in `notebooks/
 - The corpus is small and clean, so these scores say little about large, messy document sets.
 - PDF headings are detected by font size, which suits these files but not every PDF.
 - The citation check confirms a source is cited; whether it supports the sentence is only measured in the evaluation.
+- Faithfulness varies between runs: one multi-source question is sometimes answered with only one of the two sources it needs.
 - Correctness is checked by looking for the expected fact in the answer.
 - The web page lets you choose a role for demonstration. A real system would take the role from a signed-in user.
