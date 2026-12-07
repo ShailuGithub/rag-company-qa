@@ -1,0 +1,9 @@
+# On-Call Rota
+
+## Rotation
+
+Engineers rotate on call weekly, starting Monday at 10:00.
+
+## Allowance
+
+The on-call allowance is $150 per week.

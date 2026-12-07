@@ -1,0 +1,9 @@
+# Open Source Usage
+
+## Allowed Licences
+
+MIT, Apache 2.0 and BSD libraries may be used without approval.
+
+## Restricted Licences
+
+GPL and AGPL libraries need written approval from Legal.

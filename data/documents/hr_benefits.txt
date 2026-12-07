@@ -1,0 +1,9 @@
+# Employee Benefits
+
+## Health Insurance
+
+Health insurance covers each employee, spouse and two children up to INR 5 lakh per year.
+
+## Learning Budget
+
+Each employee has a learning budget of $400 per year.

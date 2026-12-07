@@ -1,0 +1,329 @@
+{
+  "hr_leave_policy": {
+    "department": "hr",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "hr_manager",
+      "finance_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "hr_travel_policy": {
+    "department": "hr",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr_manager",
+      "finance_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "hr_remote_work": {
+    "department": "hr",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "hr_manager",
+      "finance_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "hr_onboarding": {
+    "department": "hr",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "hr_manager",
+      "finance_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "hr_performance_review": {
+    "department": "hr",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr_manager",
+      "finance_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "hr_salary_bands": {
+    "department": "hr",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "hr_manager",
+      "executive"
+    ]
+  },
+  "hr_disciplinary_log": {
+    "department": "hr",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "hr_manager",
+      "executive"
+    ]
+  },
+  "hr_benefits": {
+    "department": "hr",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr_manager",
+      "finance_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "fin_q3_revenue": {
+    "department": "finance",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "fin_annual_budget": {
+    "department": "finance",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "fin_procurement": {
+    "department": "finance",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr_manager",
+      "finance_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "fin_invoice_processing": {
+    "department": "finance",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr_manager",
+      "finance_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "fin_cash_position": {
+    "department": "finance",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "fin_audit_findings": {
+    "department": "finance",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "finance_manager",
+      "executive",
+      "legal_counsel"
+    ]
+  },
+  "fin_expense_cards": {
+    "department": "finance",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr_manager",
+      "finance_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "fin_acquisition_plan": {
+    "department": "finance",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "executive"
+    ]
+  },
+  "eng_coding_standards": {
+    "department": "engineering",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr_manager",
+      "finance_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "eng_incident_runbook": {
+    "department": "engineering",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "engineer",
+      "executive"
+    ]
+  },
+  "eng_release_process": {
+    "department": "engineering",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr_manager",
+      "finance_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "eng_architecture": {
+    "department": "engineering",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "engineer",
+      "executive"
+    ]
+  },
+  "eng_security_practices": {
+    "department": "engineering",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr_manager",
+      "finance_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "eng_oncall": {
+    "department": "engineering",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "engineer",
+      "executive"
+    ]
+  },
+  "eng_backup_policy": {
+    "department": "engineering",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "engineer",
+      "executive"
+    ]
+  },
+  "eng_dev_setup": {
+    "department": "engineering",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "hr_manager",
+      "finance_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "legal_code_of_conduct": {
+    "department": "legal",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "hr_manager",
+      "finance_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "legal_data_retention": {
+    "department": "legal",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr_manager",
+      "finance_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "legal_nda_template": {
+    "department": "legal",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr_manager",
+      "finance_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "legal_litigation_status": {
+    "department": "legal",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "legal_client_contracts": {
+    "department": "legal",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "legal_counsel",
+      "executive",
+      "finance_manager"
+    ]
+  },
+  "legal_privacy_notice": {
+    "department": "legal",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "hr_manager",
+      "finance_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "legal_open_source": {
+    "department": "legal",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "engineer",
+      "hr_manager",
+      "finance_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  }
+}

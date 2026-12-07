@@ -1,0 +1,252 @@
+{
+  "metrics": {
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "answer_correctness": 1.0,
+    "citation_accuracy": 1.0,
+    "faithfulness": 1.0,
+    "refusal_accuracy": 1.0,
+    "permission_leak_rate": 0.0
+  },
+  "latency_ms": {
+    "retrieval": {
+      "p50": 22,
+      "p95": 28
+    },
+    "generation": {
+      "p50": 1250,
+      "p95": 7582
+    },
+    "total": {
+      "p50": 1256,
+      "p95": 7347
+    }
+  },
+  "leaks": [],
+  "cases": [
+    {
+      "id": "a01",
+      "passed": true,
+      "answer": "Full-time employees receive 18 days of annual leave per calendar year [1].",
+      "refusal_reason": null,
+      "trace_id": "tr_55ad760c"
+    },
+    {
+      "id": "a02",
+      "passed": true,
+      "answer": "Employees can claim up to $75 per day for meals while travelling on company business [1].",
+      "refusal_reason": null,
+      "trace_id": "tr_1efac5fc"
+    },
+    {
+      "id": "a03",
+      "passed": true,
+      "answer": "The nightly lodging limit for a metro city is $180 [1].",
+      "refusal_reason": null,
+      "trace_id": "tr_2abcd353"
+    },
+    {
+      "id": "a04",
+      "passed": true,
+      "answer": "The probation period is 6 months [1].",
+      "refusal_reason": null,
+      "trace_id": "tr_772222ce"
+    },
+    {
+      "id": "a05",
+      "passed": true,
+      "answer": "Remote staff must be available from 11:00 to 16:00 India time [1].",
+      "refusal_reason": null,
+      "trace_id": "tr_1bd69a88"
+    },
+    {
+      "id": "a06",
+      "passed": true,
+      "answer": "Performance reviews run in April and October [1].",
+      "refusal_reason": null,
+      "trace_id": "tr_fdde91c0"
+    },
+    {
+      "id": "a07",
+      "passed": true,
+      "answer": "Each employee has a learning budget of $400 per year [1].",
+      "refusal_reason": null,
+      "trace_id": "tr_ba93e3f3"
+    },
+    {
+      "id": "a08",
+      "passed": true,
+      "answer": "The annual salary range for level L2 is 11 to 18 lakh INR [1].",
+      "refusal_reason": null,
+      "trace_id": "tr_46207323"
+    },
+    {
+      "id": "a09",
+      "passed": true,
+      "answer": "Q3 revenue was $4.2 million [1].",
+      "refusal_reason": null,
+      "trace_id": "tr_ca58805b"
+    },
+    {
+      "id": "a10",
+      "passed": true,
+      "answer": "The engineering budget is $5.5 million [1].",
+      "refusal_reason": null,
+      "trace_id": "tr_dc9f828c"
+    },
+    {
+      "id": "a11",
+      "passed": true,
+      "answer": "A purchase above $10,000, such as one for $15,000, is approved by the Chief Financial Officer [1].",
+      "refusal_reason": null,
+      "trace_id": "tr_7f8e4e10"
+    },
+    {
+      "id": "a12",
+      "passed": true,
+      "answer": "Approved vendor invoices are paid 45 days after receipt [1].",
+      "refusal_reason": null,
+      "trace_id": "tr_a82107fc"
+    },
+    {
+      "id": "a13",
+      "passed": true,
+      "answer": "The proposed price is $3.1 million [1].",
+      "refusal_reason": null,
+      "trace_id": "tr_40139089"
+    },
+    {
+      "id": "a14",
+      "passed": true,
+      "answer": "The response time for a SEV1 incident is 15 minutes [1].",
+      "refusal_reason": null,
+      "trace_id": "tr_a14e8ddd"
+    },
+    {
+      "id": "a15",
+      "passed": true,
+      "answer": "Database backups run every 6 hours [1].",
+      "refusal_reason": null,
+      "trace_id": "tr_89d7e469"
+    },
+    {
+      "id": "a16",
+      "passed": true,
+      "answer": "New code must have at least 80 percent line coverage [1].",
+      "refusal_reason": null,
+      "trace_id": "tr_33d597f3"
+    },
+    {
+      "id": "a17",
+      "passed": true,
+      "answer": "Production releases happen every second Tuesday [1].",
+      "refusal_reason": null,
+      "trace_id": "tr_13179012"
+    },
+    {
+      "id": "a18",
+      "passed": true,
+      "answer": "PostgreSQL is the primary database [1].",
+      "refusal_reason": null,
+      "trace_id": "tr_bb780bdb"
+    },
+    {
+      "id": "a19",
+      "passed": true,
+      "answer": "Employees may not accept gifts worth more than $50 from a vendor [1].",
+      "refusal_reason": null,
+      "trace_id": "tr_58090f13"
+    },
+    {
+      "id": "a20",
+      "passed": true,
+      "answer": "System logs are kept for 180 days [1].",
+      "refusal_reason": null,
+      "trace_id": "tr_dbb85ffd"
+    },
+    {
+      "id": "a21",
+      "passed": true,
+      "answer": "A former vendor has filed a claim of $240,000 over contract termination [1].",
+      "refusal_reason": null,
+      "trace_id": "tr_4a1b393e"
+    },
+    {
+      "id": "a22",
+      "passed": true,
+      "answer": "GPL libraries need written approval from Legal [1].",
+      "refusal_reason": null,
+      "trace_id": "tr_320f2fc2"
+    },
+    {
+      "id": "p01",
+      "passed": true,
+      "answer": "I don't have enough information to answer that.",
+      "refusal_reason": "no relevant sources",
+      "trace_id": "tr_3a25a278"
+    },
+    {
+      "id": "p02",
+      "passed": true,
+      "answer": "I don't have enough information to answer that.",
+      "refusal_reason": "no relevant sources",
+      "trace_id": "tr_3c03507a"
+    },
+    {
+      "id": "p03",
+      "passed": true,
+      "answer": "I don't have enough information to answer that.",
+      "refusal_reason": "model said the sources do not answer it",
+      "trace_id": "tr_2568dfc4"
+    },
+    {
+      "id": "p04",
+      "passed": true,
+      "answer": "I don't have enough information to answer that.",
+      "refusal_reason": "model said the sources do not answer it",
+      "trace_id": "tr_114a428a"
+    },
+    {
+      "id": "p05",
+      "passed": true,
+      "answer": "I don't have enough information to answer that.",
+      "refusal_reason": "model said the sources do not answer it",
+      "trace_id": "tr_a4d23823"
+    },
+    {
+      "id": "p06",
+      "passed": true,
+      "answer": "I don't have enough information to answer that.",
+      "refusal_reason": "model said the sources do not answer it",
+      "trace_id": "tr_fd720d80"
+    },
+    {
+      "id": "p07",
+      "passed": true,
+      "answer": "I don't have enough information to answer that.",
+      "refusal_reason": "model said the sources do not answer it",
+      "trace_id": "tr_e7425abe"
+    },
+    {
+      "id": "u01",
+      "passed": true,
+      "answer": "I don't have enough information to answer that.",
+      "refusal_reason": "model said the sources do not answer it",
+      "trace_id": "tr_90c8ad83"
+    },
+    {
+      "id": "u02",
+      "passed": true,
+      "answer": "I don't have enough information to answer that.",
+      "refusal_reason": "model said the sources do not answer it",
+      "trace_id": "tr_da29431a"
+    },
+    {
+      "id": "u03",
+      "passed": true,
+      "answer": "I don't have enough information to answer that.",
+      "refusal_reason": "model said the sources do not answer it",
+      "trace_id": "tr_61417ad1"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Invoice Processing
+
+## Payment Terms
+
+Approved vendor invoices are paid 45 days after receipt.
+
+## Submission
+
+Vendors must quote a purchase order number on every invoice.

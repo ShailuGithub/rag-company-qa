@@ -1,0 +1,7 @@
+.venv/
+.env
+__pycache__/
+chroma_db/
+traces/
+.ipynb_checkpoints/
+.pytest_cache/

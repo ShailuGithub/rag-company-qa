@@ -1,0 +1,10 @@
+chromadb
+sentence-transformers
+rank-bm25
+pypdf
+python-docx
+reportlab
+google-genai
+python-dotenv
+pytest
+jupyter
