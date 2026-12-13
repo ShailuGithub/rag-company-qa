@@ -91,3 +91,5 @@ Experiments (chunking, search modes, one failure and its fix) are in `notebooks/
 - Faithfulness varies between runs: one multi-source question is sometimes answered with only one of the two sources it needs.
 - Correctness is checked by looking for the expected fact in the answer.
 - The web page lets you choose a role for demonstration. A real system would take the role from a signed-in user.
+
+Practice line.
